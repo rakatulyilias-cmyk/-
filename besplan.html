@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Бесплатные гигабайты</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #0d1117;
+      color: #e6edf3;
+      text-align: center;
+      padding: 60px 20px;
+      margin: 0;
+    }
+    h1 {
+      color: #58a6ff;
+    }
+    .clickable {
+      font-size: 2.4rem;
+      font-weight: bold;
+      color: #f0b400;
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.25s;
+      display: inline-block;
+      padding: 12px 30px;
+      border-radius: 12px;
+      background: rgba(240, 180, 0, 0.12);
+    }
+    .clickable:hover {
+      background: rgba(240, 180, 0, 0.25);
+      transform: scale(1.08);
+    }
+    #gorilla {
+      display: none;
+      margin: 40px auto;
+      max-width: 90%;
+      border: 5px solid #444;
+      border-radius: 16px;
+      box-shadow: 0 0 30px rgba(0,0,0,0.7);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Очень важное предложение</h1>
+  <p style="font-size:1.3rem; margin: 40px 0;">
+    Нажми сюда, чтобы получить<br>до 100500 бесплатных гигабайт:
+  </p>
+
+  <div class="clickable" onclick="showGorilla()">
+    БЕСПЛАТНЫЕ ГИГАБАЙТЫ
+  </div>
+
+  <img 
+    id="gorilla" 
+    src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Gorilla_001.jpg/1280px-Gorilla_001.jpg" 
+    alt="Горилла показывает средний палец"
+  >
+
+  <script>
+    function showGorilla() {
+      const img = document.getElementById("gorilla");
+      img.style.display = img.style.display === "block" ? "none" : "block";
+      
+      // можно добавить звук или анимацию, если очень хочется :D
+      // new Audio("https://www.soundjay.com/buttons/beep-07.mp3").play();
+    }
+  </script>
+
+</body>
+</html>
